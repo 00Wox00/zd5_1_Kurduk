@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="KreditCalc.WelcomePage"
+             Title="Вход">
+
+    <ContentPage.Resources>
+        <StyleSheet Source="/mystyles.css" />
+    </ContentPage.Resources>
+
+    <StackLayout Padding="20">
+
+        <Label Text="Кредитный калькулятор"
+               StyleId="pageTitle" />
+
+        <Label Text="Фамилия:" />
+        <Entry x:Name="EntryLastName"
+               Placeholder="Введите фамилию" />
+
+        <Label Text="Имя:" />
+        <Entry x:Name="EntryFirstName"
+               Placeholder="Введите имя" />
+        <Label Text="Пароль:" />
+        <Entry x:Name="EntryPassword"
+       Placeholder="Минимум 8 символов"
+       IsPassword="True" />
+        <Label x:Name="LabelError"
+               StyleClass="errorLabel"
+               IsVisible="False" />
+
+        <Button x:Name="ButtonSignIn"
+                Text="Sign In"
+                StyleId="signInBtn"
+                Clicked="OnSignInClicked" />
+
+    </StackLayout>
+
+</ContentPage>
